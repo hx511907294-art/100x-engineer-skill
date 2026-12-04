@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "label": "Socket",
-  "message": "pending",
-  "color": "blue",
+  "label": "Socket Security",
+  "message": "Pass · Nov 24, 2026",
+  "color": "brightgreen",
   "cacheSeconds": 3600
 }
